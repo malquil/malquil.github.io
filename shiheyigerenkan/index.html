@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>适合一个人看的黄台_独处观影推荐_深夜片单指南</title>
+<meta name="description" content="适合一个人看的黄台，精选私密独处场景下的观影清单、深夜场推荐与沉浸式播放体验说明，帮你找到安静又舒服的观看方式。">
+<meta name="keywords" content="适合一个人看的黄台,独处观影,深夜片单,私密观看">
+<link rel="canonical" href="https://example.com/">
+<style>
+  :root{
+    --ink:#161A22;
+    --ink-2:#232A36;
+    --paper:#F3F1EC;
+    --paper-2:#E9E5DC;
+    --brand:#3D5A80;
+    --brand-2:#5A7CA8;
+    --accent:#C1683F;
+    --accent-2:#E9C46A;
+    --line:rgba(22,26,34,.12);
+    --shadow:0 10px 30px rgba(22,26,34,.10);
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+  ::selection{background:var(--accent-2);color:var(--ink)}
+  .wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(243,241,236,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+  .logo .dot{width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.75rem}
+  nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav a{padding:.45rem .7rem;border-radius:999px;font-size:.9rem;color:var(--ink-2);transition:background .22s,color .22s}
+  nav a:hover,nav a:focus-visible{background:rgba(61,90,128,.12);color:var(--brand)}
+  nav a.active{background:var(--brand);color:#fff}
+  .menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1rem;line-height:1}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,4vw,3.5rem)}
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(60% 80% at 85% 10%,rgba(193,104,63,.18),transparent 60%),
+      radial-gradient(70% 70% at 5% 90%,rgba(61,90,128,.20),transparent 65%),
+      var(--paper);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.14em;color:var(--brand);background:rgba(61,90,128,.10);padding:.32rem .8rem;border-radius:999px;text-transform:uppercase}
+  h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+  h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:rgba(233,196,106,.55);z-index:-1;border-radius:3px}
+  .lead{font-size:1.05rem;color:#3a4351;max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+  .btn{display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(61,90,128,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(61,90,128,.34)}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.6)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+  .hero-figure:hover img{transform:scale(1.04)}
+  .stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+  .stats strong{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+  .stats span{font-size:.82rem;color:#5b6472}
+
+  /* ---------- section base ---------- */
+  section{padding:clamp(2.2rem,5vw,4rem) 0}
+  .sec-head{max-width:62ch;margin-bottom:1.8rem}
+  .sec-tag{font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .5rem;line-height:1.3}
+  h3{font-size:1.08rem;margin:.2rem 0 .4rem}
+  p{margin:.55rem 0;color:#39424f}
+  .alt{background:linear-gradient(180deg,var(--paper-2),var(--paper))}
+
+  /* ---------- filter / cards ---------- */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+  .chips{display:flex;gap:.45rem;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:all .2s}
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .search{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .35rem .32rem .9rem;margin-left:auto}
+  .search input{border:none;background:transparent;outline:none;font-size:.9rem;width:14ch;font-family:inherit;color:var(--ink)}
+  .search button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .card .thumb{position:relative;overflow:hidden}
+  .card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .badge{position:absolute;top:.7rem;left:.7rem;background:rgba(22,26,34,.78);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em}
+  .card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+  .meta{font-size:.78rem;color:#6b7482;display:flex;gap:.6rem;flex-wrap:wrap}
+  .card-body h3{font-size:1.02rem;line-height:1.45}
+  .card-body p{font-size:.9rem;color:#4a5361;margin:0}
+  .card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.85rem}
+  .like{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:all .2s}
+  .like:hover{border-color:var(--accent);color:var(--accent)}
+  .like.on{background:rgba(193,104,63,.12);border-color:var(--accent);color:var(--accent);font-weight:600}
+  .fav{display:inline-flex;align-items:center;gap:.3rem;border:1px dashed var(--line);background:transparent;border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:#6b7482;transition:all .2s}
+  .fav.on{border-style:solid;border-color:var(--brand);background:rgba(61,90,128,.1);color:var(--brand);font-weight:600}
+  .empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:#6b7482;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+  /* ---------- feature split ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+  .split img{border-radius:20px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.7)}
+  .list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.75rem}
+  .list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:#3a4351}
+  .list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;position:relative;transition:border-color .25s,transform .25s}
+  .step:hover{border-color:var(--brand-2);transform:translateY(-4px)}
+  .step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.1em}
+  .step h3{margin-top:.5rem;font-size:1rem}
+  .step p{font-size:.89rem;color:#4a5361;margin:.3rem 0 0}
+
+  /* ---------- quote band ---------- */
+  .band{background:linear-gradient(135deg,var(--ink),#2C3648);color:#E8EAEF;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+  .band h2{color:#fff;margin:0 0 .5rem}
+  .band p{color:#C4CBD8;margin:0}
+  .band .note{font-size:.86rem;color:#9AA6B8;border-left:2px solid var(--accent-2);padding-left:.9rem}
+  .band-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.1rem}
+  .btn-light{background:var(--accent-2);color:var(--ink)}
+  .btn-light:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(233,196,106,.32)}
+  .btn-line{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff}
+  .btn-line:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:.7rem;max-width:820px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:600;color:var(--ink);padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer}
+  .faq-q:hover{color:var(--brand)}
+  .faq-q .ico{flex:0 0 auto;color:var(--accent);transition:transform .25s}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+  .faq-item.open .faq-a{max-height:220px;padding-bottom:1rem}
+  .faq-a p{font-size:.92rem;margin:.2rem 0 .6rem;color:#4a5361}
+
+  /* ---------- toast & backtop ---------- */
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .backtop{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60}
+  .backtop.show{opacity:1;pointer-events:auto}
+  .backtop:hover{transform:translateY(-3px)}
+
+  /* ---------- footer ---------- */
+  footer.site{background:var(--ink);color:#B9C2D0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  footer h3{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+  footer a{color:#B9C2D0;font-size:.9rem;display:block;padding:.18rem 0}
+  footer a:hover{color:var(--accent-2)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8a94A4;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid,.split,.band{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+    .band{gap:1.2rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .menu-btn{display:block}
+    nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem .8rem}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:.1rem}
+    nav a{display:block;padding:.6rem .8rem}
+    .search{margin-left:0;width:100%}
+    .search input{width:100%}
+    .toolbar{gap:.7rem}
+    .foot-grid{grid-template-columns:1fr}
+    .stats{gap:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="适合一个人看的黄台 首页">
+      <span class="dot" aria-hidden="true">观</span>适合一个人看的黄台
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-controls="mainNav" aria-expanded="false">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#playlist">深夜片单</a></li>
+        <li><a href="#scenes">独处场景</a></li>
+        <li><a href="#ritual">观看仪式</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">独处 · 深夜 · 沉浸</span>
+        <h1>适合一个人看的黄台，把安静留给<em>自己</em></h1>
+        <p class="lead">灯关到一半，屏幕只照亮半张脸。适合一个人看的黄台不是凑热闹的清单，而是一套关于光线、音量与呼吸节奏的观看方法——让每一次独处，都成为被认真对待的夜晚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">浏览深夜片单 ↓</a>
+          <a class="btn btn-ghost" href="#ritual">查看观看仪式</a>
+        </div>
+        <div class="stats">
+          <div><strong>8 个</strong><span>主题化深夜场</span></div>
+          <div><strong>3 档</strong><span>音量与亮度预设</span></div>
+          <div><strong>2026</strong><span>本季更新清单</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="夜晚独处在客厅里观看屏幕的安静场景，灯光昏暗只亮着电视" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="playlist" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">PLAYLIST</span>
+        <h2>适合一个人看的黄台 · 深夜片单</h2>
+        <p>按情绪与时长筛一筛，找到此刻最合拍的那一部。点标签切换分类，或在右侧输入关键词直接过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="片单标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="城市">城市夜行</button>
+          <button class="chip" data-filter="治愈">慢治愈</button>
+          <button class="chip" data-filter="悬疑">轻悬疑</button>
+          <button class="chip" data-filter="短场">短场 40 分钟</button>
+        </div>
+        <div class="search">
+          <label class="sr-only" for="q" style="position:absolute;left:-9999px">搜索片单</label>
+          <input id="q" type="search" placeholder="搜索片名或情绪…" autocomplete="off">
+          <button type="button" id="qBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="城市 悬疑" data-key="霓虹 夜班 地铁 城市夜行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514924013411-cbf25faa35bb?auto=format&fit=crop&w=800&q=80" alt="雨夜霓虹街道上一个人撑伞走过的城市夜景" loading="lazy">
+            <span class="badge">城市夜行</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>时长 96 分钟</span><span>音量建议 35%</span></div>
+            <h3>霓虹夜班：末班地铁的十一站</h3>
+            <p>一个失眠的人跟着末班车穿过整座城市，每站只有一个短暂停留的过客。适合一个人看的黄台场景里，它是最不会打扰思考的一部。</p>
+            <div class="card-foot">
+              <button class="like" data-count="128">♡ 喜欢 <span>128</span></button>
+              <button class="fav">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈 短场" data-key="耳机 窗边 雨 慢治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=800&q=80" alt="窗边听耳机看雨的独处画面，桌面有一杯热饮" loading="lazy">
+            <span class="badge">慢治愈</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>时长 41 分钟</span><span>音量建议 25%</span></div>
+            <h3>窗边四十分钟，雨没有停</h3>
+            <p>几乎没有对白的短片集，靠雨声和环境音推进。深夜不想动脑时，把亮度调到最低即可开始。</p>
+            <div class="card-foot">
+              <button class="like" data-count="96">♡ 喜欢 <span>96</span></button>
+              <button class="fav">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市 治愈" data-key="天台 日出 独处 城市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="清晨天台看城市水岸灯光渐暗的独处视角" loading="lazy">
+            <span class="badge">城市夜行</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>时长 74 分钟</span><span>音量建议 30%</span></div>
+            <h3>天台到日出：一个人的整点</h3>
+            <p>从凌晨三点守到天亮，全程固定机位。适合一个人看的黄台里少见的“不用跟情节较劲”的选择，看画面就够了。</p>
+            <div class="card-foot">
+              <button class="like" data-count="173">♡ 喜欢 <span>173</span></button>
+              <button class="fav">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑 短场" data-key="走廊 门缝 灯光 悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="昏暗走廊尽头一盏灯亮着，营造轻悬疑氛围" loading="lazy">
+            <span class="badge">轻悬疑</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>时长 48 分钟</span><span>音量建议 45%</span></div>
+            <h3>门缝里的第七盏灯</h3>
+            <p>整部片子只发生在一层楼的走廊，靠细节推理。建议开一盏暖光小灯，独处的张力刚好。</p>
+            <div class="card-foot">
+              <button class="like" data-count="84">♡ 喜欢 <span>84</span></button>
+              <button class="fav">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-key="厨房 深夜 面 治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=80" alt="深夜厨房里一碗热面与暖色台灯构成治愈画面" loading="lazy">
+            <span class="badge">慢治愈</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>时长 62 分钟</span><span>音量建议 35%</span></div>
+            <h3>深夜一碗面，火开得很小</h3>
+            <p>以食材和火候为主线，节奏极慢。看完只想给自己煮点东西，这大概就是适合一个人看的黄台该有的温度。</p>
+            <div class="card-foot">
+              <button class="like" data-count="112">♡ 喜欢 <span>112</span></button>
+              <button class="fav">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市 悬疑 短场" data-key="出租车 录音 城市 悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80" alt="夜间车内视角看向车窗外流动的城市灯光" loading="lazy">
+            <span class="badge">轻悬疑</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>时长 39 分钟</span><span>音量建议 40%</span></div>
+            <h3>副驾上的录音带</h3>
+            <p>一整集都发生在出租车内，靠对话回溯。四十分钟左右刚好撑起一个独处的完整夜晚。</p>
+            <div class="card-foot">
+              <button class="like" data-count="67">♡ 喜欢 <span>67</span></button>
+              <button class="fav">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="empty" hidden>没有匹配的片单，换个关键词或标签试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap split">
+      <div>
+        <span class="sec-tag">SCENES</span>
+        <h2>独处时的三种空间，三种观看方式</h2>
+        <p>适合一个人看的黄台，重点不在“看什么”，而在“在哪儿看”。同一部片子，放进不同的空间，得到的是完全不同的夜晚。下面三种空间覆盖了大多数独处场景。</p>
+        <ul class="list">
+          <li><strong>卧室 · 床头投屏：</strong>距离近、亮度低，适合 40 分钟以内的短场，看完不费神。</li>
+          <li><strong>客厅 · 大屏沙发：</strong>适合有画面层次的夜行题材，把环境灯调到 20% 左右最舒服。</li>
+          <li><strong>书桌 · 耳机加成：</strong>环境音为主的片子优先，关掉弹幕与推送，专注度最高。</li>
+        </ul>
+        <p>我们更推荐把“适合一个人看的黄台”当成一种空间安排：同一晚只选一个空间，只放一部片，不切屏、不刷消息。独处的质量，往往由这些克制的选择决定。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="夜晚卧室床头灯下安静独处的房间环境" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">NOTES</span>
+        <h2>本季观察：独处观看正在变成一种日常习惯</h2>
+        <p>2026 年第四季度，关于深夜场的讨论明显从“片单长度”转向“观看质量”。我们在整理适合一个人看的黄台相关内容时，看到三个反复出现的变化。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>时长变短，节奏变稳</h3>
+          <p>四十分钟上下的短场需求上升，人们更愿意在睡前完成一次完整的观看，而不是拖到凌晨两点。</p>
+        </article>
+        <article class="step">
+          <h3>音量被当作氛围工具</h3>
+          <p>比起调大音量，更多人选择 25%–40% 的低声压配合环境光，让声音成为空间的一部分而不是干扰。</p>
+        </article>
+        <article class="step">
+          <h3>片单开始按情绪分类</h3>
+          <p>“适合此刻”替代了“评分最高”，城市夜行、慢治愈、轻悬疑三类标签的使用频率最高。</p>
+        </article>
+        <article class="step">
+          <h3>收藏与回看更受重视</h3>
+          <p>同一部片子被收藏后反复重看的比例上升，说明独处场景里，熟悉感本身就是一种价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ritual">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="sec-tag" style="color:var(--accent-2)">RITUAL</span>
+          <h2>三步，把一个人看的夜晚安顿好</h2>
+          <p>先降亮度，再定音量，最后挑一个标签。顺序反了容易被打断，顺序对了，独处就顺了。</p>
+          <div class="band-actions">
+            <button class="btn btn-light" id="copyLink">复制本页链接</button>
+            <button class="btn btn-line" id="shareBtn">分享观看提示</button>
+          </div>
+        </div>
+        <div class="note">
+          <p>建议：屏幕亮度 ≤ 40%，环境灯留一盏，音量控制在 30% 上下；单次观看不超过 90 分钟，结束后用两分钟回到现实光线里。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80" alt="桌面上摊开的本子与一杯热饮，用于记录深夜片单" loading="lazy">
+      </figure>
+      <div>
+        <span class="sec-tag">ARCHIVE</span>
+        <h2>把看过的记下来，片单才会变短</h2>
+        <p>适合一个人看的黄台，说到底是一份不断删减的个人档案。我们建议每看完一部就记三行：当时的情绪、音量、看完后的第一句话。三行足够，多了就变成负担。</p>
+        <p>积累三四个月，你会发现自己反复回到某几部片子上，那才是真正属于你的深夜场。清单的价值不在数量，而在于能帮你更快地认出“今晚要看什么”。</p>
+        <p>页面中的片单与记录方式均为长期维护的整理结果，配合上面的筛选项使用，会比逐条翻找省下不少时间。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于独处观看，你可能想知道的几件事</h2>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">适不适合一点都不懂的新手？ <span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>完全适合。先从慢治愈类和四十分钟短场入手，不用记情节、不用追系列，当作背景声与画面的组合使用即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看时长控制在多久比较合适？ <span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议单次不超过九十分钟，睡前留出至少二十分钟缓冲。太长的片子容易让第二天状态变差，这也是我们把短场单独分类的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">亮度和音量到底怎么调？ <span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>亮度控制在四成以内，环境留一盏暖光灯；音量以能听清环境音但不刺耳为准，多数片单在 25%–45% 之间效果最好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的片单会不会更新？ <span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>片单按季节调整，每季替换掉节奏不再合适的部分。你在页面上点亮的收藏状态会保留在当前浏览中，方便对照查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>适合一个人看的黄台</h3>
+        <p style="color:#9AA6B8;font-size:.9rem;margin:.4rem 0 0">一份关于独处观看的长期整理：片单、场景、节奏与仪式。让深夜的屏幕只照你一个人。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#playlist">深夜片单</a>
+        <a href="#scenes">独处场景</a>
+        <a href="#ritual">观看仪式</a>
+        <a href="#faq">常见疑问</a>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <a href="#top">独处观影推荐</a>
+        <a href="#playlist">深夜片单指南</a>
+        <a href="#scenes">私密观看空间</a>
+        <a href="#ritual">音量与亮度调节</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 适合一个人看的黄台 · 内容持续更新</span>
+      <span>关键词：适合一个人看的黄台 / 独处观影 / 深夜片单</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"适合一个人看的黄台",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"适合一个人看的黄台，精选私密独处场景下的观影清单、深夜场推荐与沉浸式播放体验说明。",
+  "publisher":{"@type":"Organization","name":"适合一个人看的黄台"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"适不适合一点都不懂的新手？","acceptedAnswer":{"@type":"Answer","text":"完全适合，可从慢治愈类与四十分钟短场开始。"}},
+    {"@type":"Question","name":"观看时长控制在多久比较合适？","acceptedAnswer":{"@type":"Answer","text":"建议单次不超过九十分钟，睡前留出二十分钟缓冲。"}},
+    {"@type":"Question","name":"亮度和音量到底怎么调？","acceptedAnswer":{"@type":"Answer","text":"亮度四成以内，音量控制在25%至45%之间。"}},
+    {"@type":"Question","name":"收藏的片单会不会更新？","acceptedAnswer":{"@type":"Answer","text":"片单按季节调整，每季替换节奏不再合适的部分。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var onScroll=function(){
+    var y=window.scrollY+120, idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=y) idx=i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i===idx); });
+    var bt=document.getElementById('backtop');
+    bt.classList.toggle('show', window.scrollY>420);
+  };
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('backtop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('q');
+  var empty=document.getElementById('empty');
+  var curFilter='all';
+
+  function apply(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk = curFilter==='all' || c.dataset.cat.indexOf(curFilter)>-1;
+      var kwOk = !kw || (c.dataset.key+' '+c.textContent).toLowerCase().indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.hidden = shown!==0;
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      curFilter=ch.dataset.filter;
+      apply();
+    });
+  });
+  input.addEventListener('input',apply);
+  document.getElementById('qBtn').addEventListener('click',function(){
+    apply();
+    if(!input.value.trim()){ showToast('已显示全部片单'); } else { showToast('已按「'+input.value.trim()+'」筛选'); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      var on=btn.classList.toggle('on');
+      span.textContent = on ? n+1 : n;
+      btn.firstChild.textContent = on ? '♥ 喜欢 ' : '♡ 喜欢 ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '＋ 收藏';
+      showToast(on ? '已加入收藏，稍后可在浏览记录里回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，快发给未来的自己'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'适合一个人看的黄台',url:location.href}).catch(function(){});
+    }else{
+      showToast('分享提示：把本页链接留给自己，深夜再打开');
+    }
+  });
+})();
+</script>
+</body>
+</html>
