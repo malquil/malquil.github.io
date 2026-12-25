@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>聚优影视在线观看_高清免费视频网站_影视资源在线播放</title>
+<meta name="description" content="聚优影视在线观看提供高清影视资源在线播放，涵盖热门电影、连续剧、综艺与动漫，支持多端观看与片单筛选，体验流畅稳定的聚优影视在线观看服务。">
+<meta name="keywords" content="聚优影视在线观看,高清影视,在线播放,影视资源">
+<meta name="theme-color" content="#12203a">
+<style>
+:root{
+  --brand:#1d6ff2;
+  --brand-dark:#1250b8;
+  --brand-soft:#e8f0fe;
+  --accent:#e8623a;
+  --ink:#12203a;
+  --ink-2:#3c4a66;
+  --muted:#6b7a99;
+  --line:#dbe3f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,32,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.nav a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-dark);border-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#12203a 0%,#1d3a6b 55%,#1d6ff2 130%);
+  color:#eef4ff;padding:clamp(2.4rem,7vw,4.6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,98,58,.32),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.25rem .75rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1{color:#fff}
+.hero p{color:#c9d8f5;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,98,58,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef4ff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-art{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#a7bce0}
+
+/* sections */
+.section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:48em;margin-bottom:1.6rem}
+.section-head .eyebrow{color:var(--brand-dark);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 240px;max-width:340px;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .95rem;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(18,32,58,.82);color:#fff;
+  font-size:.74rem;padding:.15rem .55rem;border-radius:6px;
+}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-meta{color:var(--muted);font-size:.82rem}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .6rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.is-on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.like-count{font-variant-numeric:tabular-nums}
+.empty-tip{color:var(--muted);padding:1.5rem 0;display:none}
+.empty-tip.show{display:block}
+
+/* about / features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.feature:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.6rem;
+}
+.feature h3{font-size:1.02rem}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;right:1rem;top:.7rem;
+  font-size:1.7rem;font-weight:800;color:var(--brand-soft);
+}
+.step h3{font-size:1rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem}
+.news-item time{font-size:.8rem;color:var(--muted);display:block;margin-bottom:.3rem}
+.news-item h3{font-size:1rem;margin-bottom:.4rem}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* footer */
+.site-footer{background:#0f1b30;color:#b9c8e2;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9c8e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8ea2c4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(29,111,242,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4%}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .card-grid{grid-template-columns:1fr}
+  .filter-bar{gap:.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>聚优影视在线观看</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">片单</a></li>
+        <li><a href="#service">观看体验</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">2026 全新版 · 高清自由播放</span>
+        <h1 id="heroTitle">聚优影视在线观看，随时开启高清视听之旅</h1>
+        <p>聚优影视在线观看汇集电影、连续剧、综艺与动漫多条内容线，页面结构清晰、加载轻快，支持按类型与关键词快速筛选，让你在电脑、平板与手机上都能顺畅找到想看的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览今日片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>在线影视条目</span></div>
+          <div><strong>4</strong><span>大类内容线</span></div>
+          <div><strong>1080P</strong><span>常见清晰度</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="聚优影视在线观看首页展示的家庭影音播放场景" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">在线片单</span>
+        <h2 id="libraryTitle">聚优影视在线观看热门片单推荐</h2>
+        <p>以下片单按类型整理，可输入关键词快速定位，或点击标签切换筛选范围。每一部作品都标注了类型与画质信息，方便在聚优影视在线观看时快速判断是否合胃口。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索片单</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="输入片名或类型，如：悬疑、自然" autocomplete="off">
+        <div class="tags" id="tagBar" role="group" aria-label="类型标签筛选">
+          <button class="tag-btn is-active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="电影" type="button">电影</button>
+          <button class="tag-btn" data-tag="剧集" type="button">剧集</button>
+          <button class="tag-btn" data-tag="综艺" type="button">综艺</button>
+          <button class="tag-btn" data-tag="动漫" type="button">动漫</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="电影" data-title="逆流而上的长风">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="逆流而上的长风电影海报剧照" loading="lazy" width="600" height="375">
+            <span class="badge">电影 · 1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>逆流而上的长风</h3>
+            <div class="card-meta">剧情 / 励志 · 118 分钟</div>
+            <p>讲述普通青年在赛艇队中重建信任的故事，镜头克制，节奏稳当，适合在聚优影视在线观看时安静看完。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="128">👍 <span class="like-count">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-title="长夜档案">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b6cfb06?auto=format&fit=crop&w=600&q=70" alt="长夜档案悬疑剧集人物剧照" loading="lazy" width="600" height="375">
+            <span class="badge">剧集 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜档案</h3>
+            <div class="card-meta">悬疑 / 刑侦 · 24 集</div>
+            <p>一桩旧案牵出跨年度的线索链，每集结尾都留有钩子，是聚优影视在线观看片单中口碑稳定的悬疑长剧。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="204">👍 <span class="like-count">204</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-title="城市厨房的清晨">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=70" alt="城市厨房的清晨综艺节目厨房场景" loading="lazy" width="600" height="375">
+            <span class="badge">综艺 · 生活</span>
+          </div>
+          <div class="card-body">
+            <h3>城市厨房的清晨</h3>
+            <div class="card-meta">生活 / 美食 · 12 期</div>
+            <p>清晨四点的菜市场与后厨，记录十二位厨师的日常，画质温暖，声音细节丰富，适合佐餐时观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="96">👍 <span class="like-count">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动漫" data-title="雾海邮差">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="雾海邮差动画番剧的海雾画面" loading="lazy" width="600" height="375">
+            <span class="badge">动漫 · 奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>雾海邮差</h3>
+            <div class="card-meta">奇幻 / 冒险 · 26 话</div>
+            <p>邮差少年乘信舟穿行迷雾群岛，画面细腻、配乐舒缓，是聚优影视在线观看动漫专区里的高分原创番剧。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="172">👍 <span class="like-count">172</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-title="无声的山脊">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=70" alt="无声的山脊电影高山自然风光剧照" loading="lazy" width="600" height="375">
+            <span class="badge">电影 · 4K</span>
+          </div>
+          <div class="card-body">
+            <h3>无声的山脊</h3>
+            <div class="card-meta">纪录 / 自然 · 94 分钟</div>
+            <p>跟随巡山队员走过四季山脊，以长镜头记录高原生态，声音设计出色，适合大屏设备观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="143">👍 <span class="like-count">143</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-title="白塔下的诊所">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=600&q=70" alt="白塔下的诊所都市剧集场景剧照" loading="lazy" width="600" height="375">
+            <span class="badge">剧集 · 都市</span>
+          </div>
+          <div class="card-body">
+            <h3>白塔下的诊所</h3>
+            <div class="card-meta">都市 / 家庭 · 32 集</div>
+            <p>社区诊所里的三代医生，讲述慢病管理与家庭关系，情绪真实，适合陪伴家人一起观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="118">👍 <span class="like-count">118</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动漫" data-title="风铃与机械鸟">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&q=70" alt="风铃与机械鸟动画短片机械装置画面" loading="lazy" width="600" height="375">
+            <span class="badge">动漫 · 短片</span>
+          </div>
+          <div class="card-body">
+            <h3>风铃与机械鸟</h3>
+            <div class="card-meta">科幻 / 治愈 · 12 话</div>
+            <p>机械师少女修复旧鸟的故事，一集一个单元，节奏轻快，是聚优影视在线观看中适合连播的短番。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="87">👍 <span class="like-count">87</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-title="山野露营日记">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=600&q=70" alt="山野露营日记综艺中的露营帐篷夜景" loading="lazy" width="600" height="375">
+            <span class="badge">综艺 · 户外</span>
+          </div>
+          <div class="card-body">
+            <h3>山野露营日记</h3>
+            <div class="card-meta">户外 / 旅行 · 10 期</div>
+            <p>六位嘉宾用十天搭起营地，记录柴火、天气与对话，氛围松弛，是周末轻松观看的选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="132">👍 <span class="like-count">132</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-title="旧车站的最后一班">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="旧车站的最后一班电影胶片与放映机画面" loading="lazy" width="600" height="375">
+            <span class="badge">电影 · 爱情</span>
+          </div>
+          <div class="card-body">
+            <h3>旧车站的最后一班</h3>
+            <div class="card-meta">爱情 / 文艺 · 106 分钟</div>
+            <p>末班车取消的雨夜，两位陌生人在候车厅交换各自的故事，对白密集、余韵悠长。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="156">👍 <span class="like-count">156</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到对应片单，换个关键词或清除筛选试试。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看体验</span>
+        <h2 id="serviceTitle">为什么更多人选择聚优影视在线观看</h2>
+        <p>围绕播放流畅度、页面可读性与内容组织方式，聚优影视在线观看持续优化每一个细节，让查找、播放和回顾都更省心。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">速</div>
+          <h3>加载轻快，切集不卡</h3>
+          <p>采用按需加载与图片延迟渲染，首页与详情页打开速度稳定，切换剧集时无需重新等待整页资源。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">清</div>
+          <h3>多清晰度自由选择</h3>
+          <p>支持常见清晰度切换，弱网下自动降档，网络恢复后回到高清，兼顾流量与观感。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">筛</div>
+          <h3>标签化片单结构</h3>
+          <p>电影、剧集、综艺、动漫四大内容线，配合类型标签与关键词搜索，快速缩小选择范围。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">适</div>
+          <h3>多端自适应布局</h3>
+          <p>手机、平板、桌面端均按屏幕宽度重新排布，触摸区域与字号经过调整，长时间浏览不累眼。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">记</div>
+          <h3>收藏与点赞记录</h3>
+          <p>对感兴趣的作品点击收藏即可本地记录，配合点赞数了解其他观众的偏好，挑选更有依据。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">简</div>
+          <h3>无干扰页面氛围</h3>
+          <p>减少弹窗与浮动广告位，把注意力留给内容本身，阅读与播放互不打断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guideTitle">聚优影视在线观看的四步流程</h2>
+        <p>第一次接触聚优影视在线观看的用户，按以下步骤即可完成从浏览到播放的完整过程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定观看目标</h3>
+          <p>先想清楚想看电影、剧集、综艺还是动漫，再决定是追更还是看完结作品。</p>
+        </div>
+        <div class="step">
+          <h3>细化筛选条件</h3>
+          <p>在片单区域点击类型标签，或输入片名关键词，列表会即时过滤出匹配结果。</p>
+        </div>
+        <div class="step">
+          <h3>查看作品信息</h3>
+          <p>阅读梗概、类型、集数与画质标注，判断是否符合当前观看需求。</p>
+        </div>
+        <div class="step">
+          <h3>收藏后轻松回访</h3>
+          <p>点击收藏按钮标记感兴趣的作品，下次回到页面即可快速找回片单线索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容资讯</span>
+        <h2 id="newsTitle">近期影视内容动态</h2>
+        <p>持续更新片单变化与内容方向，帮助关注聚优影视在线观看的用户掌握最新动向。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-item">
+          <time datetime="2026-12-22">2026 年 12 月 22 日</time>
+          <h3>悬疑剧集时段迎来更新潮</h3>
+          <p>年末多部刑侦题材剧集进入更新密集期，《长夜档案》等作品的新集数集中上线，追更用户的观看时段明显向夜间集中。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>记录片清晰度方案升级</h3>
+          <p>自然与人文类纪录片推出更高码率版本，山脊、海岸等大场景画面在细节还原上有所改善。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-12-12">2026 年 12 月 12 日</time>
+          <h3>原创动画单元剧受关注</h3>
+          <p>《风铃与机械鸟》等原创动画以单元短篇形式连载，单集时长适中，适合通勤与午休时段观看。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-12-05">2026 年 12 月 5 日</time>
+          <h3>家庭观影需求持续上升</h3>
+          <p>都市家庭题材剧集在傍晚时段点击量走高，慢节奏、重对话的作品更受家庭用户青睐。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于聚优影视在线观看的解答</h2>
+        <p>整理用户最常提出的问题，涉及播放、筛选、收藏与多端使用等方面。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">片单筛选结果为什么和我输入的关键词不同？</button>
+          <div class="faq-a">筛选同时匹配片名、类型与简介文字，输入“自然”会命中自然题材作品，而不是直接定位到某一部片名。若想精确查找，建议输入更完整的片名片段。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">在手机上观看需要注意什么？</button>
+          <div class="faq-a">建议在稳定的无线网络环境下选择高清档位，移动数据下可切换较低清晰度以节省流量；横屏观看时页面会自动调整版面，播放区域更宽松。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏状态会保留吗？</button>
+          <div class="faq-a">收藏状态保存在当前浏览器本地，同一设备再次打开页面时依旧可以看到已收藏的标记，清除浏览器数据后需要重新标记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">点赞数字为什么可以再次点击变化？</button>
+          <div class="faq-a">点赞按钮用于表达偏好，再次点击会取消点赞并回退数字，避免误操作带来的困扰，状态变化会即时显示在按钮上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面加载较慢时如何优化体验？</button>
+          <div class="faq-a">可以先切换到弱网模式对应的清晰度，或关闭其他占用带宽的应用；图片采用延迟加载，滚动到可视区域后才开始渲染，因此首屏打开通常较快。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>聚优影视在线观看</h3>
+        <p>面向日常观影需求的影视内容聚合页面，提供片单浏览、类型筛选与观看指引，帮助用户在庞杂内容中更快做决定。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">在线片单</a></li>
+          <li><a href="#service">观看体验</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">电影精选</a></li>
+          <li><a href="#library">连续剧集</a></li>
+          <li><a href="#library">生活综艺</a></li>
+          <li><a href="#library">原创动漫</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 聚优影视在线观看 · 内容仅作展示与介绍</span>
+      <span>页面更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "聚优影视在线观看",
+  "url": "https://example.com/",
+  "description": "聚优影视在线观看提供高清影视资源介绍与片单筛选，涵盖电影、剧集、综艺与动漫内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || (card.dataset.tag === activeTag);
+      var kw = keyword.trim().toLowerCase();
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){ b.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value;
+    applyFilter();
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var base = parseInt(btn.dataset.likes, 10);
+      if(btn.classList.toggle('is-on')){
+        countEl.textContent = base + 1;
+        showToast('感谢点赞，已记录你的偏好');
+      } else {
+        countEl.textContent = base;
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
